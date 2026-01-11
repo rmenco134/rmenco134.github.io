@@ -1,0 +1,57 @@
+  body {
+        background-color: #a2c9a7;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif, sans-serif;
+        color: #333;
+        text-align: center;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+        margin: 0;
+        padding: 0;
+
+    }
+    
+  
+  .corazon-flotante {
+            position: fixed;
+            left: 50%;
+            top: 50%;
+            transform: translate(-50%, -50%);
+            font-size: 4em;
+            color: red;
+            pointer-events: none;
+            animation: aparecer 1s ease;
+            z-index: 9999;
+        }
+        @keyframes aparecer {
+            0% { opacity: 0; transform: translate(-50%, -60%) scale(0.5);}
+            50% { opacity: 1; transform: translate(-50%, -50%) scale(1.2);}
+            100% { opacity: 0; transform: translate(-50%, -40%) scale(0.8);}
+        }
+
+.imagen {
+    width: 80px;    /* Cambia el tamaño a tu gusto */
+    height: 80px;
+    position: fixed;
+    pointer-events: none;
+    z-index: 9999;
+    animation: aparecer 2s ease;
+}
+
+.buton {
+    background-color: #ff69b4;
+    color: rgb(255, 255, 255);
+    border: none;
+    border-radius: 20px;
+    padding: 15px 30px;
+    font-size: 1.2em;
+    font-family: 'Arial Rounded MT Bold', Arial, sans-serif;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    transition: background 0.3s, transform 0.2s;
+}
+.buton:hover {
+    background-color: #ff1493;
+    transform: scale(1.08);
+}

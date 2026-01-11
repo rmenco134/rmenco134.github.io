@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>penesote bien rico </title> 
+    <link rel="icon" href="pasted-image_ormbg.ico">
+    
+</head>
+<body>
+    <link rel="stylesheet" href="estilos.css">
+
+    <div>
+    <header> <h1> BUENAS TARDES</h1></header>
+    <!-- Agrega un elemento de audio oculto -->
+    <audio id="sonido" src="a.mp3"></audio>
+
+    <button class="buton" onclick="mostrarCorazon()"> CLIKEAME AMOR </button>
+    <p> VUELVE CONMIGO PORFAVORR </p>
+
+    <script>
+      function mostrarCorazon() {
+    document.getElementById('sonido').play();
+
+    // Crear el corazón flotante
+    const corazon = document.createElement('span');
+    corazon.className = 'corazon-flotante';
+    corazon.textContent = '❤️';
+    document.body.appendChild(corazon);
+
+    // Eliminar el corazón después de 1 segundo
+    setTimeout(() => {
+        corazon.remove();
+    }, 1000);
+
+    // Crear la imagen flotante
+    const imagen = document.createElement('img');
+    imagen.src = '4158127.webp'; // Cambia esto por la ruta de tu imagen
+    imagen.alt = 'Imagen flotante';
+    imagen.className = 'imagen'; // Usa la misma animación
+    document.body.appendChild(imagen);
+
+       // Generar posición aleatoria (entre 10% y 80% para que no salga fuera de pantalla)
+    const left = Math.random() * 70 + 10; // 10% a 80%
+    const top = Math.random() * 70 + 10;  // 10% a 80%
+    imagen.style.left = left + '%';
+    imagen.style.top = top + '%';
+
+
+    // Eliminar la imagen después de 1 segundo
+    setTimeout(() => {
+        imagen.remove();
+    }, 1000);
+}
+    </script>
+    </div>
+</body>
+</html>
